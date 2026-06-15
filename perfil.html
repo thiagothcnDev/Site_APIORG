@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Perfil do Associado</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Cabeçalho -->
+    <header class="header">
+      <div class="logo-area">
+        <img src="img/logo.png" alt="Logo APIORG" class="logo" />
+      </div>
+      <div class="status_login">
+        <li>Olá, <span id="nomeUsuario">Visitante</span></li>
+
+        <li>
+          <a href="#" id="btnLoginLogout" onclick="logout()">Sair</a>
+        </li>
+      </div>
+      <div class="container">
+        <div class="logo-text">
+          <h1>Associação do Grupo Orgânico de Apicultores de Minas Gerais</h1>
+          <p>
+            Unindo apicultores, produzindo qualidade e preservando a natureza.
+          </p>
+        </div>
+        <nav>
+          <ul class="menu">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="perfil.html">Perfil</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Perfil -->
+    <main class="perfil-container">
+      <div class="perfil-card">
+        <img
+          class="perfil-imagem"
+          src="imagem-principal.jpg"
+          alt="Descrição da imagem"
+          onerror="
+            this.onerror = null;
+            this.src = 'img/logo.png';
+          "
+        />
+
+        <h2 id="nomeAssociado">Associado</h2>
+
+        <p>
+          <strong>E-mail:</strong>
+          <span id="emailAssociado">email@exemplo.com</span>
+        </p>
+
+        <p>
+          <strong>Função:</strong>
+          Apicultor Associado
+        </p>
+
+        <p>
+          <strong>Data de Cadastro:</strong>
+          15/06/2026
+        </p>
+
+        <p>
+          <strong>Produção Anual:</strong>
+          1.200 kg de mel
+        </p>
+
+        <p>
+          <strong>Situação:</strong>
+          Ativo
+        </p>
+      </div>
+    </main>
+    <script>
+      const usuarioLogado = localStorage.getItem("usuarioLogado");
+
+      if (!usuarioLogado) {
+        alert("Você precisa estar logado para acessar o perfil.");
+
+        window.location.href = "index.html";
+      }
+    </script>
+    <script src="script.js"></script>
+    <div id="footer">
+      <script src="footer.js"></script>
+    </div>
+  </body>
+</html>

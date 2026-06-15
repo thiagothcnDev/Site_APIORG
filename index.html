@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    
+    <div class="container_login">
+      <div class="card_login">
+        <img src="img/logo.png" alt="Logo APIORG" class="logo" />
+        <h2>Login</h2>
+        <form>
+          <input type="email" id="email" placeholder="E-mail" required />
+          <input type="password" id="senha" placeholder="Senha" required />
+          <button type="submit" onclick="fazerLogin()">Entrar</button>
+        </form>
+
+        <p>Não possui conta?</p>
+        <a href="cadastro.html">Cadastrar</a>
+        <hr>
+        <a href="home.html">Entrar como Visitante</a>
+      </div>
+    </div>
+    <script src="script.js"></script>
+    <div id="footer">
+      <script src="footer.js"></script>
+    </div>
+  </body>
+</html>
